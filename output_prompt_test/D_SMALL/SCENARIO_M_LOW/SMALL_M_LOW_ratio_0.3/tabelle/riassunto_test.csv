@@ -1,0 +1,6 @@
+File,Accuracy,TP,TN,FP,FN,CPU_Media,CPU_Max
+metrics_155647.json,1.0,4,11,0,0,16.571,2939.4
+metrics_153734.json,1.0,4,11,0,0,8.062,25.6
+metrics_154549.json,1.0,4,11,0,0,8.672,41.8
+metrics_161534.json,1.0,4,11,0,0,8.173,25.9
+metrics_162742.json,1.0,4,11,0,0,8.1,25.4

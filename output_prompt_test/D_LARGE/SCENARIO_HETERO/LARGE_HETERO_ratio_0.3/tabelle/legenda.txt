@@ -1,0 +1,5 @@
+metrics_170622.json -> noise 5%
+metrics_171241.json -> noise 10%
+metrics_170028.json -> noise 2%
+metrics_162428.json -> noise 0%
+metrics_172622.json -> noise 20%

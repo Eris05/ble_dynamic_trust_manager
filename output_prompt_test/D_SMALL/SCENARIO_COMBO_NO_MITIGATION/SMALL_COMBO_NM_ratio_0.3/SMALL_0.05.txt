@@ -1,0 +1,1622 @@
+
+[CONFIG] Nodi (Modello Alpha+Beta) | Deployment: SMALL | Scenario: COMBO | Noise: 5% | *** NO MITIGATION ***
+  - Server Legittimi : 11
+  - Server Malevoli  : 4 (Attack: ALL)
+  - % Malevoli       : 30%
+  - Client           : 1
+  - Durata           : 300s
+
+[server_legit_00] Advertising STARTED - F0:AA:00:00:01:01 (Malevolo: False)
+[server_legit_01] Advertising STARTED - F0:AA:00:00:02:02 (Malevolo: False)
+[server_legit_02] Advertising STARTED - F0:AA:00:00:03:03 (Malevolo: False)
+[server_legit_03] Advertising STARTED - F0:AA:00:00:04:04 (Malevolo: False)
+[server_legit_04] Advertising STARTED - F0:AA:00:00:05:05 (Malevolo: False)
+[server_legit_05] Advertising STARTED - F0:AA:00:00:06:06 (Malevolo: False)
+[server_legit_06] Advertising STARTED - F0:AA:00:00:07:07 (Malevolo: False)
+[server_legit_07] Advertising STARTED - F0:AA:00:00:08:08 (Malevolo: False)
+[server_legit_08] Advertising STARTED - F0:AA:00:00:09:09 (Malevolo: False)
+[server_legit_09] Advertising STARTED - F0:AA:00:00:0A:0A (Malevolo: False)
+[server_legit_10] Advertising STARTED - F0:AA:00:00:0B:0B (Malevolo: False)
+[server_evil_00] Advertising STARTED - F0:AA:00:00:0C:0C (Malevolo: True)
+[server_evil_01] Advertising STARTED - F0:AA:00:00:0D:0D (Malevolo: True)
+[server_evil_02] Advertising STARTED - F0:AA:00:00:0E:0E (Malevolo: True)
+[server_evil_03] Advertising STARTED - F0:AA:00:00:0F:0F (Malevolo: True)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=78.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=101.40s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=131.82s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=171.37s (a=1.3, b=0.0)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.444 | CV=0.556 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.286 | CV=0.714 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.211 | CV=0.789 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.138 | CV=0.862 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.118 | CV=0.882 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.103 | CV=0.897 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.082 | CV=0.918 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.074 | CV=0.926 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:04:04 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=171.37s (a=1.3, b=0.0)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.211 | CV=0.789 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.118 | CV=0.882 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.082 | CV=0.918 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.051 | CV=0.949 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=171.37s (a=1.3, b=0.0)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.118 | CV=0.882 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.043 | CV=0.957 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:08:08 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=171.37s (a=1.3, b=0.0)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.800 | CV=0.200 | Stato=VERIFIED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.667 | CV=0.333 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.571 | CV=0.429 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.500 | CV=0.500 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.444 | CV=0.556 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.400 | CV=0.600 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.364 | CV=0.636 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.333 | CV=0.667 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.308 | CV=0.692 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.286 | CV=0.714 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.267 | CV=0.733 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.250 | CV=0.750 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.235 | CV=0.765 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.222 | CV=0.778 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.211 | CV=0.789 | Stato=EXTERNAL
+      -> [MATH] F0:AA:00:00:07:07 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=171.37s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=113.37s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.059 | CV=0.941 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.056 | CV=0.944 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.053 | CV=0.947 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.050 | CV=0.950 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:03:03 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=113.37s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.238 | CV=0.762 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.227 | CV=0.773 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.217 | CV=0.783 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.208 | CV=0.792 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.200 | CV=0.800 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.192 | CV=0.808 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.185 | CV=0.815 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.179 | CV=0.821 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.172 | CV=0.828 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.161 | CV=0.839 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.156 | CV=0.844 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.152 | CV=0.848 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.147 | CV=0.853 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=113.37s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.053 | CV=0.947 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.045 | CV=0.955 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.040 | CV=0.960 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.036 | CV=0.964 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=113.37s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.027 | CV=0.973 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=222.78s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=125.49s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:06:06 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=125.49s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.162 | CV=0.838 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.158 | CV=0.842 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.154 | CV=0.846 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.150 | CV=0.850 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.146 | CV=0.854 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.140 | CV=0.860 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.136 | CV=0.864 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.133 | CV=0.867 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.130 | CV=0.870 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.128 | CV=0.872 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.122 | CV=0.878 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.120 | CV=0.880 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.118 | CV=0.882 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=125.49s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.035 | CV=0.965 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.030 | CV=0.970 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.026 | CV=0.974 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:08:08 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=125.49s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.052 | CV=0.948 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.050 | CV=0.950 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.046 | CV=0.954 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.044 | CV=0.956 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.043 | CV=0.957 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.041 | CV=0.959 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.040 | CV=0.960 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:03:03 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=289.61s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=93.12s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.027 | CV=0.973 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.025 | CV=0.975 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=93.12s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.043 | CV=0.957 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.042 | CV=0.958 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.041 | CV=0.959 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.040 | CV=0.960 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.037 | CV=0.963 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.036 | CV=0.964 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.036 | CV=0.964 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.035 | CV=0.965 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.034 | CV=0.966 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=93.12s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=93.12s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.132 | CV=0.868 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.130 | CV=0.870 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.127 | CV=0.873 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.123 | CV=0.877 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.121 | CV=0.879 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.119 | CV=0.881 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.117 | CV=0.883 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.115 | CV=0.885 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.113 | CV=0.887 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.109 | CV=0.891 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.108 | CV=0.892 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.106 | CV=0.894 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.104 | CV=0.896 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=93.92s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.116 | CV=0.884 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.114 | CV=0.886 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.113 | CV=0.887 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.110 | CV=0.890 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.108 | CV=0.892 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.107 | CV=0.893 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.105 | CV=0.895 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.104 | CV=0.896 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.103 | CV=0.897 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.101 | CV=0.899 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.099 | CV=0.901 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.098 | CV=0.902 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.096 | CV=0.904 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=93.92s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.037 | CV=0.963 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.036 | CV=0.964 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.035 | CV=0.965 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.034 | CV=0.966 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.034 | CV=0.966 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.033 | CV=0.967 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.031 | CV=0.969 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=93.92s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.025 | CV=0.975 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=93.92s (a=0.2, b=0.6)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=74.65s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.106 | CV=0.894 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.105 | CV=0.895 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.103 | CV=0.897 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.102 | CV=0.898 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.101 | CV=0.899 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.099 | CV=0.901 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.098 | CV=0.902 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.097 | CV=0.903 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.096 | CV=0.904 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.095 | CV=0.905 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.094 | CV=0.906 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.093 | CV=0.907 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.092 | CV=0.908 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=74.65s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=74.65s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=74.65s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.034 | CV=0.966 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.033 | CV=0.967 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.033 | CV=0.967 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.031 | CV=0.969 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.031 | CV=0.969 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.030 | CV=0.970 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.030 | CV=0.970 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.029 | CV=0.971 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=71.28s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=71.28s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.031 | CV=0.969 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.031 | CV=0.969 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.030 | CV=0.970 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.030 | CV=0.970 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.029 | CV=0.971 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.029 | CV=0.971 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.029 | CV=0.971 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=71.28s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.099 | CV=0.901 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.098 | CV=0.902 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.097 | CV=0.903 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.096 | CV=0.904 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.095 | CV=0.905 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.094 | CV=0.906 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.093 | CV=0.907 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.093 | CV=0.907 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.092 | CV=0.908 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.090 | CV=0.910 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.089 | CV=0.911 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.088 | CV=0.912 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.080 | CV=0.920 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.079 | CV=0.921 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=71.28s (a=0.2, b=0.6)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=59.05s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.070 | CV=0.930 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.066 | CV=0.934 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.064 | CV=0.936 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.064 | CV=0.936 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.063 | CV=0.937 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=59.05s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=59.05s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=59.05s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=54.58s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=54.58s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.073 | CV=0.927 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.072 | CV=0.928 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.070 | CV=0.930 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.066 | CV=0.934 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.064 | CV=0.936 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.063 | CV=0.937 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=54.58s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=54.58s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=46.35s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.076 | CV=0.924 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.075 | CV=0.925 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.074 | CV=0.926 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.072 | CV=0.928 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.070 | CV=0.930 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.066 | CV=0.934 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.064 | CV=0.936 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.063 | CV=0.937 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=46.35s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=46.35s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=46.35s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=42.02s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=42.02s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.017 | CV=0.983 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=42.02s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=42.02s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.076 | CV=0.924 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.075 | CV=0.925 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.074 | CV=0.926 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.072 | CV=0.928 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.070 | CV=0.930 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.066 | CV=0.934 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.053 | CV=0.947 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.053 | CV=0.947 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.053 | CV=0.947 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=36.21s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=36.21s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=36.21s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=36.21s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.064 | CV=0.936 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=32.45s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=32.45s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.080 | CV=0.920 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.078 | CV=0.922 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.060 | CV=0.940 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=32.45s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=32.45s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=28.22s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=28.22s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=28.22s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.088 | CV=0.912 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.086 | CV=0.914 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.081 | CV=0.919 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.079 | CV=0.921 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.075 | CV=0.925 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.073 | CV=0.927 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.070 | CV=0.930 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.064 | CV=0.936 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=28.22s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=25.11s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.080 | CV=0.920 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.078 | CV=0.922 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.075 | CV=0.925 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.074 | CV=0.926 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.073 | CV=0.927 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.070 | CV=0.930 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.066 | CV=0.934 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.063 | CV=0.937 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=25.11s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.027 | CV=0.973 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.025 | CV=0.975 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=25.11s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=25.11s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=21.95s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=21.95s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.027 | CV=0.973 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.025 | CV=0.975 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=21.95s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.088 | CV=0.912 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.086 | CV=0.914 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.081 | CV=0.919 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.079 | CV=0.921 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.075 | CV=0.925 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.073 | CV=0.927 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.070 | CV=0.930 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.068 | CV=0.932 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.064 | CV=0.936 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=21.95s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=19.46s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.027 | CV=0.973 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=19.46s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.018 | CV=0.982 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.014 | CV=0.986 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=19.46s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.105 | CV=0.895 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.095 | CV=0.905 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.087 | CV=0.913 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.080 | CV=0.920 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.074 | CV=0.926 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=19.46s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=17.06s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.021 | CV=0.979 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=17.06s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=17.06s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.105 | CV=0.895 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.095 | CV=0.905 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.087 | CV=0.913 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.080 | CV=0.920 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.074 | CV=0.926 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=17.06s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=15.09s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.010 | CV=0.990 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=15.09s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.088 | CV=0.912 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.086 | CV=0.914 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.081 | CV=0.919 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.079 | CV=0.921 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.054 | CV=0.946 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=15.09s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.035 | CV=0.965 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.030 | CV=0.970 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.026 | CV=0.974 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=15.09s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=13.26s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=13.26s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=13.26s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.035 | CV=0.965 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.030 | CV=0.970 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.026 | CV=0.974 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=13.26s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=11.70s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.105 | CV=0.895 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.095 | CV=0.905 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.087 | CV=0.913 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.080 | CV=0.920 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.074 | CV=0.926 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.069 | CV=0.931 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.065 | CV=0.935 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=11.70s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=11.70s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.035 | CV=0.965 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=11.70s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=10.29s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.035 | CV=0.965 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.030 | CV=0.970 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.026 | CV=0.974 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.023 | CV=0.977 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.012 | CV=0.988 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=10.29s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=10.29s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.500 | CV=0.500 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.333 | CV=0.667 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.250 | CV=0.750 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.200 | CV=0.800 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=10.29s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=9.08s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=9.08s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=9.08s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=9.08s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=7.99s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=7.99s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=7.99s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=7.99s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.500 | CV=0.500 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.333 | CV=0.667 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.250 | CV=0.750 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.200 | CV=0.800 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=7.05s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=7.05s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=7.05s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=7.05s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.500 | CV=0.500 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.333 | CV=0.667 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.250 | CV=0.750 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.200 | CV=0.800 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=6.21s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.019 | CV=0.981 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.015 | CV=0.985 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=6.21s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=6.21s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.500 | CV=0.500 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.333 | CV=0.667 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.250 | CV=0.750 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.200 | CV=0.800 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=6.21s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=5.47s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=5.47s (a=0.2, b=0.6)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=5.47s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=5.47s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=7.11s (a=1.3, b=0.0)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.667 | CV=0.333 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.500 | CV=0.500 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.400 | CV=0.600 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.333 | CV=0.667 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.286 | CV=0.714 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.250 | CV=0.750 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.222 | CV=0.778 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.200 | CV=0.800 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.182 | CV=0.818 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.154 | CV=0.846 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.133 | CV=0.867 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.118 | CV=0.882 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=5.00s (a=0.2, b=0.6)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=5.00s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=5.00s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=5.00s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.009 | CV=0.991 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=5.00s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=6.50s (a=1.3, b=0.0)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.286 | CV=0.714 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=5.00s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:04:04 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0D:0D -> dt=5.27s (a=0.2, b=0.6)
+[client_00] ⚠️ F0:AA:00:00:0D:0D RIVELA LA SUA NATURA: Avvia attacco DOS (CONNECTION_TIMEOUT)!
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.500 | CV=0.500 | Stato=RESTRICTED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.333 | CV=0.667 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.250 | CV=0.750 | Stato=EXTERNAL
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.200 | CV=0.800 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.143 | CV=0.857 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.125 | CV=0.875 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.111 | CV=0.889 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.100 | CV=0.900 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.083 | CV=0.917 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.077 | CV=0.923 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.071 | CV=0.929 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.067 | CV=0.933 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0D:0D -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0B:0B -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:08:08 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:06:06 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:03:03 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0C:0C -> dt=5.00s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0C:0C RIVELA LA SUA NATURA: Avvia attacco MITM (MIC_FAILURE)!
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.016 | CV=0.984 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.011 | CV=0.989 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0C:0C -> Score=0.008 | CV=0.992 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:0A:0A -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:07:07 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0F:0F -> dt=5.00s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0F:0F Avvia attacco DOWNGRADE (INSUFFICIENT_ENCRYPTION)!
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0F:0F -> Score=0.013 | CV=0.987 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:02:02 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:01:01 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:09:09 -> dt=300.00s (a=1.3, b=0.0)
+      -> [MATH] F0:AA:00:00:0E:0E -> dt=5.00s (a=0.2, b=0.6)
+[client_00]  F0:AA:00:00:0E:0E RIVELA LA SUA NATURA: Avvia attacco BRUTE (PAIRING_FAILED)!
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.167 | CV=0.833 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.091 | CV=0.909 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.062 | CV=0.938 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.048 | CV=0.952 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.038 | CV=0.962 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.032 | CV=0.968 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.028 | CV=0.972 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.024 | CV=0.976 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.022 | CV=0.978 | Stato=QUARANTINED
+      -> [TRUST] F0:AA:00:00:0E:0E -> Score=0.020 | CV=0.980 | Stato=QUARANTINED
+      -> [MATH] F0:AA:00:00:05:05 -> dt=300.00s (a=1.3, b=0.0)
+
+[DONE] Accuracy: 0.733

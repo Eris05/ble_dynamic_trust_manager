@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.515,
+  "TP": 0,
+  "TN": 17,
+  "FP": 0,
+  "FN": 16,
+  "no_mitigation": true,
+  "cpu_overhead": {
+    "avg": 2.473,
+    "min": 0.0,
+    "max": 85.7,
+    "samples": 598
+  }
+}

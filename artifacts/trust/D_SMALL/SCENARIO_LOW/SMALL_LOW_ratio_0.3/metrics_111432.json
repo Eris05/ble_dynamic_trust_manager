@@ -1,0 +1,13 @@
+{
+  "accuracy": 1.0,
+  "TP": 4,
+  "TN": 11,
+  "FP": 0,
+  "FN": 0,
+  "cpu_overhead": {
+    "avg": 5.289,
+    "min": 0.0,
+    "max": 19.9,
+    "samples": 349
+  }
+}

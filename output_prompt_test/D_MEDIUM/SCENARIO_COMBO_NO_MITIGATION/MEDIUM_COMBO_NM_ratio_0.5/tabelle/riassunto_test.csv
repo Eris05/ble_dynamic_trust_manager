@@ -1,0 +1,6 @@
+File,Accuracy,TP,TN,FP,FN,CPU_Media,CPU_Max
+metrics_202004_noprotect.json,0.515,0,17,0,16,2.564,73.2
+metrics_201400_noprotect.json,0.515,0,17,0,16,2.54,73.7
+metrics_195723_noprotect.json,0.515,0,17,0,16,2.505,73.4
+metrics_200829_noprotect.json,0.515,0,17,0,16,2.473,85.7
+metrics_195141_noprotect.json,0.515,0,17,0,16,2.433,75.7

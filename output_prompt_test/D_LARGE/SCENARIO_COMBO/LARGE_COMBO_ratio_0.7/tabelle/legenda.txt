@@ -1,0 +1,6 @@
+File,Accuracy,TP,TN,FP,FN,CPU_Media,CPU_Max
+metrics_125826.json -> noise 5%
+metrics_130507.json -> noise 10%
+metrics_124433.json -> noise 2%
+metrics_134337.json -> noise 20%
+metrics_121151.json -> noise 0%
